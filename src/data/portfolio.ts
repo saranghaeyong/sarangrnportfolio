@@ -48,6 +48,9 @@ export const ABOUT = {
   headingItalic: 'Focused on building.',
   paragraphs: [
     'I am an MCA graduate passionate about technology, software development and artificial intelligence. I enjoy solving problems, exploring new ideas and creating useful applications.',
+    'Through my academic journey at Cochin University of Science and Technology, I have developed a strong interest in programming, Python, machine learning and building software that addresses real-world challenges.',
+    'I enjoy learning new tools and technologies, experimenting with ideas and turning concepts into practical projects. My academic work includes a research project on phishing website detection, combining machine learning, CNNs and large language models.',
+    'I believe in continuous learning, writing better code and improving through hands-on experience. I am eager to contribute to meaningful projects, collaborate with others and grow as a software developer.',
   ],
   highlights: [
     { label: 'Postgraduate Degree', value: 'MCA, CUSAT (2024 – 2026)' },
