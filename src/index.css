@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -15,11 +16,33 @@
   --color-rule: #D9D6CC;
 }
 
+:root {
+  color-scheme: light;
+  --surface-paper: #F4F2EC;
+  --surface-alt: #EBE8DF;
+  --surface-card: #FBFAF7;
+  --text-primary: #20231F;
+  --text-muted: #5A5F57;
+  --accent-olive: #68745D;
+  --border-rule: #D9D6CC;
+}
+
+.dark {
+  color-scheme: dark;
+  --surface-paper: #171916;
+  --surface-alt: #1D201B;
+  --surface-card: #21241F;
+  --text-primary: #F1F0E9;
+  --text-muted: #A8ACA2;
+  --accent-olive: #879477;
+  --border-rule: #2F342C;
+}
+
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #F4F2EC;
-    color: #20231F;
+    background-color: var(--surface-paper);
+    color: var(--text-primary);
     scroll-padding-top: 5.5rem;
   }
 

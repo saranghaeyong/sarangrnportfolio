@@ -57,8 +57,23 @@
         ]
       }
     </script>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('srn-theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-[#F4F2EC] text-[#20231F] antialiased selection:bg-[#68745D]/20 selection:text-[#20231F]">
+  <body class="bg-[#F4F2EC] text-[#20231F] antialiased transition-colors duration-200 selection:bg-[#68745D]/20 selection:text-[#20231F] dark:bg-[#171916] dark:text-[#F1F0E9] dark:selection:bg-[#879477]/30 dark:selection:text-[#F1F0E9]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
