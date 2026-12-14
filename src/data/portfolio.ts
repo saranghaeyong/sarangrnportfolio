@@ -208,4 +208,6 @@ export const PERSONAL_DETAILS: PersonalDetailItem[] = [
   { label: 'Religion', value: 'Hindu' },
   { label: 'Caste', value: 'SC' },
   { label: 'Date of Birth', value: '08 May 2001' },
+  { label: 'Marital Status', value: 'Single' },
+  { label: 'Languages Known', value: 'English, Malayalam, Tamil' },
 ];
