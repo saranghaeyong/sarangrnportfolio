@@ -54,7 +54,7 @@ export function Hero() {
               </a>
 
               <a
-                href="/Sarang_RN_CV.pdf"
+                href="/assets/aistudio/Sarang_RN_CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-sm border border-[#485341] bg-[#485341] px-5 py-2.5 text-sm font-medium text-[#FBFAF7] shadow-sm transition-colors duration-150 hover:bg-[#3A4334] hover:border-[#3A4334] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#485341] dark:border-[#879477] dark:bg-[#879477] dark:text-[#171916] dark:hover:bg-[#99A689] dark:hover:border-[#99A689] dark:focus-visible:outline-[#879477]"
