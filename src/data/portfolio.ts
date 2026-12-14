@@ -47,10 +47,7 @@ export const ABOUT = {
   heading: 'Curious by nature.',
   headingItalic: 'Focused on building.',
   paragraphs: [
-    'I am a postgraduate computer applications graduate with an interest in software development, programming and intelligent computing.',
-    'My academic background has provided me with a foundation in Python, Java, C, SQL/MySQL and web technologies.',
-    'My academic project involved developing a hybrid phishing website detection approach combining Large Language Model-based webpage analysis with CNN-based URL classification and attention mechanisms.',
-    'I enjoy exploring new technologies, understanding technical challenges and developing useful software applications.',
+    'I am an MCA graduate passionate about technology, software development and artificial intelligence. I enjoy solving problems, exploring new ideas and creating useful applications.',
   ],
   highlights: [
     { label: 'Postgraduate Degree', value: 'MCA, CUSAT (2024 – 2026)' },
